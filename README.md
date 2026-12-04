@@ -1,4 +1,16 @@
-# Cinema Scroll Web — Agent Skill
+<p align="center">
+  <img src="assets/hero-studio-monitor.jpg" alt="A cinema scroll website built with the Cinema Scroll Web agent skill, shown on a studio monitor" width="100%">
+</p>
+
+# Cinema Scroll Web — Agent Skill for Apple-Style Scroll Websites
+
+**Tell your coding agent "build a cinema scroll landing page for my product" and get the Apple product-page feel: a full-screen stage where video plays as you scroll, not another boxed SaaS template.**
+
+<p align="center">
+  <img src="assets/demo-autolister-scroll.gif" alt="Live scroll recording of autolister.eu, a landing page built with this skill: the scroll-scrubbed hero, chapter rail and floating cards" width="640"><br>
+  <sub>Live scroll recording of <a href="https://autolister.eu/en">autolister.eu</a>, built with this skill.</sub>
+</p>
+
 
 A step-by-step skill for AI coding agents (Claude Code, Codex, Antigravity, Hermes, zCode/GLM, OpenCode) to design and ship full-viewport scroll-scrub cinema websites with:
 
@@ -12,7 +24,7 @@ A step-by-step skill for AI coding agents (Claude Code, Codex, Antigravity, Herm
 ## Install
 
 ```bash
-git clone https://github.com/timurabi3/cinema-scroll-web.git ~/.agents/skills/cinema-scroll-web
+git clone https://github.com/timurabi3/cinema-scroll-web-agent-skill.git ~/.agents/skills/cinema-scroll-web
 ln -sfn ../../.agents/skills/cinema-scroll-web ~/.claude/skills/cinema-scroll-web
 ln -sfn ../../.agents/skills/cinema-scroll-web ~/.codex/skills/cinema-scroll-web
 ln -sfn ../../.agents/skills/cinema-scroll-web ~/.hermes/skills/cinema-scroll-web
