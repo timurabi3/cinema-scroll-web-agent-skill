@@ -21,7 +21,16 @@ A step-by-step skill for AI coding agents (Claude Code, Codex, Antigravity, Herm
 - **Cache-safe static server (`scripts/serve.py`)** preventing RFC 9111 browser heuristic disk caching
 - **Mandatory Playwright visual + functional QA gate** across desktop (`1440×900`) and mobile (`390×844`)
 
-## Install
+## Install (one-liner)
+
+Install across Claude Code, Codex, Cursor, Windsurf, Antigravity, OpenCode, and Hermes via **[skills.sh](https://skills.sh)**:
+
+```bash
+npx skills add timurabi3/cinema-scroll-web-agent-skill
+```
+
+<details>
+<summary><b>Manual git clone + symlinks</b></summary>
 
 ```bash
 git clone https://github.com/timurabi3/cinema-scroll-web-agent-skill.git ~/.agents/skills/cinema-scroll-web
@@ -31,6 +40,8 @@ ln -sfn ../../.agents/skills/cinema-scroll-web ~/.hermes/skills/cinema-scroll-we
 ln -sfn ../../.agents/skills/cinema-scroll-web ~/.zcode/skills/cinema-scroll-web
 ln -sfn ../../../.agents/skills/cinema-scroll-web ~/.gemini/config/skills/cinema-scroll-web
 ```
+
+</details>
 
 ## Contents
 
