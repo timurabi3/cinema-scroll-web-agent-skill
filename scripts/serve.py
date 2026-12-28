@@ -18,9 +18,14 @@ class CacheSafeHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=ROOT, **kwargs)
 
+    def send_response_only(self, code, message=None):
+        # A missing versioned file can appear later in the same deployment.
+        self._asset_response = code in (200, 206, 304)
+        super().send_response_only(code, message)
+
     def end_headers(self):
-        path = self.path.split("?", 1)[0]
-        if path == "/" or path.endswith(".html") or path.endswith(".htm"):
+        path = self.translate_path(getattr(self, "path", ""))
+        if not self._asset_response or path.lower().endswith((os.sep, ".html", ".htm")):
             self.send_header("Cache-Control", "no-cache, no-store, must-revalidate")
             self.send_header("Pragma", "no-cache")
             self.send_header("Expires", "0")
